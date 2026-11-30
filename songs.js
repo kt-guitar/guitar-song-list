@@ -161,7 +161,7 @@ const songs = [
     date: "2026-10-19",
     youtube: "https://youtu.be/aFyHcsMljd8",
     difficulty: 4,
-    comment: "丁寧さが相当求められる指弾き、アンプの音量カチ上げて良いので相当優しいタッチで弾いてあげましょう"
+    comment: "丁寧さが相当求められる指弾き。アンプの音量カチ上げて良いので相当優しいタッチで弾いてあげましょう"
   },
   {
     album: "phenomenon",
@@ -193,7 +193,7 @@ const songs = [
     date: "2026-08-15",
     youtube: "https://www.youtube.com/watch?v=2e_2nqk4s28",
     difficulty: 2,
-    comment: "バレーコードさえ弾ければだいぶ易しめ曲です"
+    comment: "さすがにイントロは2本で弾かざるを得ないぐらい素敵なフレーズなので2本で弾きました。バレーコードさえ弾ければそこそこ易しめ曲です"
   },
   {
     album: "eyes",
@@ -313,7 +313,7 @@ const songs = [
     date: "2026-06-23",
     youtube: "https://www.youtube.com/watch?v=bOPeQm0K_bc",
     difficulty: 5,
-    comment: "頭1~2つ抜けた難しさで体感は★6ぐらい、ソロ～Cメロ辺りが難しすぎるしこのフレーズ歌いながら弾いてるのはまじでどういうこと…？"
+    comment: "頭1~2つ抜けた難しさで体感は★6ぐらい。ソロ～Cメロ辺りが難しすぎるしこのフレーズ歌いながら弾いてるのはまじでどういうこと…？"
   },
   {
     album: "theory",
@@ -345,7 +345,7 @@ const songs = [
     date: "2026-06-11",
     youtube: "https://www.youtube.com/watch?v=c-1McT9TNoc",
     difficulty: 2,
-    comment: "弦飛びアルペジオの練習にもってこいの曲、ソロはフィーリングで！"
+    comment: "弦飛びアルペジオの練習にもってこいの曲。ソロはフィーリングで！"
   },
   {
     album: "flask",
@@ -401,7 +401,7 @@ const songs = [
     date: "2026-11-09",
     youtube: "https://youtu.be/OT-SPrrOGEU",
     difficulty: 3,
-    comment: "イントロのコードのリフだけでもう大優勝ソングです、開放弦の使い方が芸術的すぎてすごい…"
+    comment: "イントロのコードのリフだけでもう大優勝ソングです。開放弦の使い方が芸術的すぎてすごい…"
   },
   {
     album: "hameln",
@@ -473,7 +473,7 @@ const songs = [
     date: "2026-08-10",
     youtube: "https://www.youtube.com/watch?v=RrVwKVsZQFg",
     difficulty: 3,
-    comment: "速いけどコード自体はそこまで複雑ではないかも？イントロのリフは小指を使う練習になると思います"
+    comment: "速いけどコード自体はそこまで複雑ではないかも？イントロのリフは小指を使う良い練習になると思います"
   },
   {
     album: "thirsty",
@@ -481,7 +481,7 @@ const songs = [
     date: "2026-05-01",
     youtube: "https://www.youtube.com/watch?v=Oq86Mle6ySw",
     difficulty: 2,
-    comment: "★2ですがギターソロは割と弾き応えのある難易度かと思います、ライブでやるときは2周ぐらいソロ回ししてしまいましょう"
+    comment: "★2ですがギターソロは割と弾き応えのある難易度かと思います。ライブでやるときは2周ぐらいソロ回ししてしまいましょう"
   },
   {
     album: "thirsty",
@@ -497,7 +497,7 @@ const songs = [
     date: "2026-06-01",
     youtube: "https://www.youtube.com/watch?v=sr7vjCSVeO0",
     difficulty: 4,
-    comment: "コードがめちゃめちゃ複雑すぎて最も耳コピの手応えが無い…耳コピ自信ニキさんたちどうか訂正して…"
+    comment: "コードがめちゃめちゃ複雑すぎて最も耳コピの手応えが無い…耳コピ自信ニキさんたちどうか訂正してください…"
   },
   {
     album: "その他",
