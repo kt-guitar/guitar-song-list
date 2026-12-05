@@ -462,7 +462,7 @@ const songs = [
   {
     album: "thirsty",
     title: "色水",
-    date: "2026-12-6",
+    date: "2026-12-06",
     youtube: "https://www.youtube.com/watch?v=SnBGwk2aIaQ",
     difficulty: 3,
     comment: "色水リモートverをガン見しながら極力運指も再現しつつ目コピ耳コピしましたがギターソロ普通にムズすぎる…"
