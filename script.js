@@ -5,6 +5,52 @@ const sortSelect = document.getElementById("sortSelect");
 const lastUpdated = document.getElementById("lastUpdated");
 
 const collapsedAlbums = new Set();
+const selectedDifficulties = new Set();
+
+function setupDifficultyFilter() {
+  const filter = document.createElement("div");
+  filter.className = "difficulty-filter";
+  const label = document.createElement("span");
+  label.id = "difficultyFilterLabel";
+  label.textContent = "難しさ目安で絞り込み";
+
+  const buttons = document.createElement("div");
+  buttons.className = "difficulty-filter-buttons";
+  buttons.setAttribute("role", "group");
+  buttons.setAttribute("aria-labelledby", label.id);
+
+  const options = [0, 1, 2, 3, 4, 5];
+  const controls = options.map(value => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "difficulty-filter-button";
+    button.textContent = value === 0 ? "すべて" : "★" + value;
+    button.setAttribute("aria-label", value === 0 ? "すべての難しさ" : "難しさ " + value);
+    button.setAttribute("aria-pressed", String(value === 0));
+    button.addEventListener("click", () => {
+      if (value === 0) {
+        selectedDifficulties.clear();
+      } else if (selectedDifficulties.has(value)) {
+        selectedDifficulties.delete(value);
+      } else {
+        selectedDifficulties.add(value);
+      }
+      controls.forEach((control, index) => {
+        const active = index === 0
+          ? selectedDifficulties.size === 0
+          : selectedDifficulties.has(options[index]);
+        control.setAttribute("aria-pressed", String(active));
+      });
+      // 絞り込んだ曲がすぐに見えるようにする。
+      collapsedAlbums.clear();
+      render();
+    });
+    buttons.appendChild(button);
+    return button;
+  });
+  filter.append(label, buttons);
+  document.querySelector(".controls").appendChild(filter);
+}
 
 sortSelect.innerHTML = `
   <option value="album">アルバム順</option>
@@ -58,7 +104,10 @@ function getVisibleSongs() {
       normalize(song.title).includes(keyword) ||
       normalize(song.album).includes(keyword);
 
-    return matchesSearch;
+    const matchesDifficulty =
+      selectedDifficulties.size === 0 || selectedDifficulties.has(song.difficulty);
+
+    return matchesSearch && matchesDifficulty;
   });
 
   const sortType = sortSelect.value;
@@ -215,7 +264,7 @@ function createAlbumSection(album, albumSongs) {
       <span class="chevron" aria-hidden="true"></span>
       <span class="album-name">${escapeHtml(album)}</span>
     </span>
-    <span class="album-count">全${totalCount}曲</span>
+    <span class="album-count">${albumSongs.length === totalCount ? `全${totalCount}曲` : `${albumSongs.length}/${totalCount}曲`}</span>
   `;
 
   headerButton.addEventListener("click", () => {
@@ -337,6 +386,7 @@ function escapeAttribute(value) {
 searchInput.addEventListener("input", render);
 sortSelect.addEventListener("change", render);
 
+setupDifficultyFilter();
 renderSummary();
 render();
 
